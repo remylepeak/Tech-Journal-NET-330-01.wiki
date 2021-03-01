@@ -8,3 +8,5 @@ VLAN	VLAN_NAME	Hosts Needed	Network	Netmask	Router Address
 200	StuWireless	900	10.17.0.0	/22	10.17.0.1	
 210	FSWireless	650	10.17.4.0	/22	10.17.4.1	
 
+Follow these subnets when configuring the pools for the network. 
+ip helper-address is a great piece of code to set up IP addresses on the specific network.
