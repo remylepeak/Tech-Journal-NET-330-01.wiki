@@ -1,3 +1,0 @@
-For both Target 1 and Target 2, I used the same 2 scans: Nmap -sV 192.168.124.128(9) and Nmap -A 192.168.124.128(9). Both commands gave a lot of information of Targets 1 and 2, from the number of open and closed ports to the specific services running. 
-
-I did not run into any issues with this lab, as both target VM's and the main Kali VM all booted and ran properly. I realized that Nmap wasn't installed on Target 1, but really didn't need to scan from the specific target and instead ran both scans from the Kali VM.
