@@ -4,3 +4,5 @@
 (config-nacl-myacl)# permit ip any any
 (config)# interface fastEthernet 0/0 
 (config-if)# ip access-group MYACL in
+
+For bonus assignments, I set up the ISP server and mail Web access to the mail server.
